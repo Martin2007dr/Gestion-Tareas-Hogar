@@ -1,0 +1,22 @@
+<h1>Integrantes del hogar</h1>
+
+<ul>
+{% for integrante in integrantes %}
+
+<li>
+    {{ integrante.nombre }}
+    - {{ integrante.edad }} años
+</li>
+
+{% empty %}
+
+<li>No hay integrantes.</li>
+
+{% endfor %}
+</ul>
+
+<hr>
+
+<a href="{% url 'inicio:menu' %}">
+    Volver al menú
+</a>

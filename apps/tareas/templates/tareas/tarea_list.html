@@ -1,0 +1,25 @@
+<h1>Tareas asignadas</h1>
+
+<ul>
+{% for tarea in tareas %}
+
+<li>
+    {{ tarea.nombre }}
+    -
+    {{ tarea.integrante.nombre }}
+</li>
+
+{% empty %}
+
+<li>No hay tareas.</li>
+
+{% endfor %}
+</ul>
+
+
+
+<hr>
+
+<a href="{% url 'inicio:menu' %}">
+    Volver al menú
+</a>

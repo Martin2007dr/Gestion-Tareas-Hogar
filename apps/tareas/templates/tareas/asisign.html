@@ -1,0 +1,5 @@
+<h1>Agregar Integrante</h1>
+<form method="post">  {% csrf_token %}
+    {{ integrante_form.as_p }}
+    <button type="submit">Guardar</button>
+</form>
